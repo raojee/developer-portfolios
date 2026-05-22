@@ -2,6 +2,8 @@
 
 A list of developer portfolios for your inspiration
 
+<!-- Updated: brief editorial note added on 2026-05-22 -->
+
 Have you built a portfolio? Are you proud of it?! Open a [Pr](./CONTRIBUTING.md) to this repo and
 
 This repo was inspired by [Ali Spittel'S](https://twitter.com/ASpittel) tweet
@@ -1140,6 +1142,7 @@ This repo can serve as a source of inspiration for your portfolio!
 
 ## R
 
+- [Rao Tahir](https://raotahir.online) [Full Stack Developer & AI Engineer]
 - [Rabeeh](https://sayyedrabeeh.github.io/personal)
 - [Rabin Thami](https://www.rabinthami.com.np)
 - [Radiat Hossain Ridoy](https://radiat.netlify.app)
